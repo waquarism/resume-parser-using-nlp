@@ -1,7 +1,38 @@
-# Environments
-.env
-.venv
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
 
+# Thumbnails
+._*
 
+# Files that might appear on external disks
+.Spotlight-V100
+.Trashes
 
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
 
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.conda/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Logs
+*.log
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# VSCode / PyCharm project settings
+.vscode/
+.idea/
