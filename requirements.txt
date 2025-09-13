@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+datasets
+matplotlib
+pdfplumber
+datasets
+torch
+accelerate
+pdfminer.six
+transformers
+pymupdf
+spacy

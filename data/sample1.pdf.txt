@@ -1,0 +1,168 @@
+ 
+ 
+ 
+ 
+ 
++91 8271981162               hello@waquar.com    https://waquar.com     Jamia Nagar, Okhla 
++91 8709613859                 
+ 
+                 
+ 
+ 
+ New Delhi -  110025 
+ 
+ 
+waquar.com/linkedin      waquar.com/facebook         waquar.com/github        waquar.com/projects    
+ 
+ 
+ 
+    
+  
+ 
+ 
+ 
+v 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Waquar Hassan  
+      IT Graduate 
+OBJECTIVE: A graduate of IT seeking a challenging yet rewarding job position in a 
+progressive organization that will provide me an opportunity to utilize my technical skills and 
+abilities in an engineering capacity. 
+SOCIAL LINKS
+WORK EXPERIENCE: 
+Web Developer @Newtron (Code Converter) 
+July 2020 ~ Dec 2020 – 6 Months 
+Responsible for coding, modifying and 
+maintaining the function of CPP to C and C to 
+CPP conversion of code 
+ 
+UI Developer @CardPlus (Card Game) 
+April 2021 ~ June 2021 – 3 Months 
+Responsible for coding and modifying the  
+40% of user interface 
+  
+INTERNSHIP: 
+Web Developer ~ Intern @CodingExpo  
+March 2020 ~ June 2020 – 3 Month 
+Worked on a LMS platform & responsible for 
+front-end part, database management & 
+payment gateway integration in the web app 
+ 
+Web Developer ~ Intern @SoftRetic  
+Jan 2020 ~ March 2020 – 3 Month 
+Responsible for off-page and on-page SEO, 
+manual link-building, back-linking, social 
+posting, analyzing, reviewing competitor site 
+ 
+ 
+ACADEMIC EDUCATION: 
+ 
+Bachlor’s In Computer Application   
+2019-2022 - CCSU 
+Institute of Management Studies Noida  
+ 
+Senior Secondary – 12th  
+2017-2019  BSEB 
+C.B.I Inter College 
+  
+Secondary School – 10th  
+2017 - BSEB 
+JRS High School 
+  
+AWARD & ACHIEVEMENT: 
+• GitHub Student Developer Pack - 2021 
+• AWS Educate ~ Introduction to RPA - 2020 
+• SoftRetic ~ Web Challenge - 2018 
+                                                                                                                                                                                                                                                                                                                 
+ 
+ 
+                                                                                                                                                                                                                                                                                                      Version~1.2 
+Hobbies: 
+LANGUAGES : 
+     • JavaScript  
+     • C++ 
+     • HTML 
+     • CSS 
+     • C  
+     • Dart 
+SKILLS & KNOWLEDGE: 
+     • Chrome DevTools  
+     • Node.js 
+     • Github  
+     • DevOps  
+SOFT SKILLS: 
+    • Quick Learner                             
+    • Team Coordination            
+    • Adaptability     
+    • Communication 
+    • Problem Solving 
+OTHER SKILLS: 
+    • WordPress 
+    • MS Office  
+    • Photoshop  
+    • Premier Pro 
+    • After Effects 
+    • Canva 
+    • Digital Marketing • IoT  
+TECHNOLOGIES: 
+    • Flutter  
+    • VS Code 
+    • WebStorm  
+    • Android Studio    
+    • Firebase  
+    • Zoho Desk  
+PERSONAL PROJECTS: 
+CardPlus ~ 2021 - Source 
+It is an online multiplayer game which 
+generates a CP code through which players 
+can enter in the room and can play game 
+together 
+ 
+Softretic ~ 2020 - Source 
+A github profile analyze tool where we can 
+get the information of github user like total 
+public repos, forks. It fetches data from 
+github using axios library for http requests 
+ 
+Newtron ~ 2021 - Source 
+A website where anyone can convert their 
+code for free just in one click. It takes the 
+code from the user and ask language to 
+convert that code into it then return the 
+converted code 
+ 
+EXTRA CURRICULAR: 
+• Actively contributes to open-source project    
+by coding, PR, report bugs, documentation 
+ 
+• Member of Facebook Developer Circle, 
+Delhi NCR, organized by Facebook 
+ 
+• Member of CodeChef IMS Noida Chapter, 
+organized 10+ webinars in the college   
+ 
+LANGUAGES: 
+• Hindi Full Professional Proficiency 
+• English Professional Working Proficiency 
+• Spanish  Basic Proficiency 
+  
+ 
+ 
